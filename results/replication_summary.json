@@ -1,0 +1,61 @@
+{
+  "paper": {
+    "title": "I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models",
+    "venue": "IEEE ICRA 2026",
+    "arxiv": "https://arxiv.org/abs/2509.16072",
+    "upstream_repo": "https://github.com/clemgris/I-FailSense",
+    "base_vlm": "google/paligemma2-3b-mix-224",
+    "hooked_layers": [13, 17, 25]
+  },
+  "notebook_01_official_verification": {
+    "calvin_1p_n203": {
+      "vlm_only": {"accuracy": 0.8522, "balanced_accuracy": 0.8524, "precision": 0.8654, "recall": 0.8491, "f1": 0.8571},
+      "fs_blocks_only": {"accuracy": 0.9163, "balanced_accuracy": 0.9146, "precision": 0.8938, "recall": 0.9528, "f1": 0.9224},
+      "full_ifailsense_ga": {"accuracy": 0.9064, "balanced_accuracy": 0.9047, "precision": 0.8850, "recall": 0.9434, "f1": 0.9132},
+      "paper_table1_full_ga": {"accuracy": 0.9064, "precision": 0.8850, "recall": 0.9434, "f1": 0.9132}
+    },
+    "droid_1p_zeroshot_n276": {
+      "vlm_only": {"accuracy": 0.5326, "balanced_accuracy": 0.5326, "f1": 0.2543},
+      "fs_blocks_only": {"accuracy": 0.5616, "balanced_accuracy": 0.5616, "f1": 0.5784},
+      "full_ifailsense_ga": {"accuracy": 0.5507, "balanced_accuracy": 0.5507, "f1": 0.3737},
+      "paper_table2_full_ga": {"accuracy": 0.5580, "precision": 0.6250, "recall": 0.2899, "f1": 0.3960}
+    },
+    "aha_1p_zeroshot_fail_only_n400": {
+      "vlm_only": {"failure_detection_rate": 0.8575},
+      "fs_blocks_only": {"failure_detection_rate": 0.6950},
+      "full_ifailsense_ga": {"failure_detection_rate": 0.8300}
+    }
+  },
+  "notebook_02_from_scratch_stage2_fs": {
+    "train_samples": 10248,
+    "val_samples_leakage_free": 300,
+    "epochs": 2,
+    "before_training_val_acc": 0.5167,
+    "best_val_acc": 0.8600,
+    "calvin_1p_n203": {
+      "our_fs_blocks_only": {"accuracy": 0.8867, "balanced_accuracy": 0.8858, "f1": 0.8930},
+      "our_full_ifailsense_ga": {"accuracy": 0.8867, "balanced_accuracy": 0.8854, "f1": 0.8940}
+    },
+    "droid_1p_zeroshot_n276": {
+      "our_fs_blocks_only": {"accuracy": 0.5435, "f1": 0.3505},
+      "our_full_ifailsense_ga": {"accuracy": 0.5543, "f1": 0.3204}
+    },
+    "aha_1p_zeroshot_fail_only_n400": {
+      "our_fs_blocks_only": {"failure_detection_rate": 0.9075},
+      "our_full_ifailsense_ga": {"failure_detection_rate": 0.8550}
+    }
+  },
+  "notebook_03_from_scratch_stage1_lora": {
+    "base_model": "google/paligemma2-3b-mix-224",
+    "trainable_params": 23752704,
+    "total_params": 3055995120,
+    "trainable_percent": 0.7772,
+    "epochs": 1,
+    "effective_batch_size": 32,
+    "before_lora_val_acc_n200": 0.5150,
+    "before_lora_valid_word_rate": 0.1200,
+    "after_1epoch_val_acc_n200": 0.6850,
+    "after_1epoch_valid_word_rate": 1.0000,
+    "after_1epoch_calvin_test_acc_n203": 0.7833
+  }
+}

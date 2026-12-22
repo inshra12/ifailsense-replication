@@ -1,0 +1,37 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets (NEVER commit HF tokens or API keys!)
+.env
+*.token
+hf_token.txt
+
+# Upstream reference clone (re-clonable from clemgris/I-FailSense)
+upstream/
+
+# Large model weights, datasets & caches
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+data/
+datasets/
+checkpoints/
+models/
+FS/
+hf_cache/
+wandb/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

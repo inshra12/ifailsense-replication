@@ -1,0 +1,21 @@
+﻿Notebook,Stage,Benchmark,N,Method,Accuracy,Balanced_Acc,Precision,Recall,F1,Paper_Acc,Paper_F1
+Notebook 1,Official Checkpoint Verification,CALVIN 1-PoV,203,Stage-1 VLM Only (LoRA),0.8522,0.8524,0.8654,0.8491,0.8571,0.8571,0.8626
+Notebook 1,Official Checkpoint Verification,CALVIN 1-PoV,203,Stage-2 FS Blocks Only,0.9163,0.9146,0.8938,0.9528,0.9224,N/A,N/A
+Notebook 1,Official Checkpoint Verification,CALVIN 1-PoV,203,Full I-FailSense (GA),0.9064,0.9047,0.885,0.9434,0.9132,0.9064,0.9132
+Notebook 1,Official Checkpoint Verification,DROID 1-PoV (Zero-Shot),276,Stage-1 VLM Only (LoRA),0.5326,0.5326,N/A,N/A,0.2543,N/A,N/A
+Notebook 1,Official Checkpoint Verification,DROID 1-PoV (Zero-Shot),276,Stage-2 FS Blocks Only,0.5616,0.5616,N/A,N/A,0.5784,N/A,N/A
+Notebook 1,Official Checkpoint Verification,DROID 1-PoV (Zero-Shot),276,Full I-FailSense (GA),0.5507,0.5507,N/A,N/A,0.3737,0.558,0.396
+Notebook 1,Official Checkpoint Verification,AHA 1-PoV (Fail-Only),400,Stage-1 VLM Only (LoRA),0.8575,0.8575,N/A,N/A,N/A,N/A,N/A
+Notebook 1,Official Checkpoint Verification,AHA 1-PoV (Fail-Only),400,Stage-2 FS Blocks Only,0.695,0.695,N/A,N/A,N/A,N/A,N/A
+Notebook 1,Official Checkpoint Verification,AHA 1-PoV (Fail-Only),400,Full I-FailSense (GA),0.83,0.83,N/A,N/A,N/A,N/A,N/A
+Notebook 2,Stage-2 FS From Scratch (2 Ep),CALVIN 1-PoV Val (Leakage-Free),300,Before Training (Random),0.5167,N/A,N/A,N/A,N/A,N/A,N/A
+Notebook 2,Stage-2 FS From Scratch (2 Ep),CALVIN 1-PoV Val (Leakage-Free),300,Our FS Blocks Best Val,0.86,N/A,N/A,N/A,N/A,N/A,N/A
+Notebook 2,Stage-2 FS From Scratch (2 Ep),CALVIN 1-PoV Test,203,Our FS Blocks Only,0.8867,0.8858,N/A,N/A,0.893,N/A,N/A
+Notebook 2,Stage-2 FS From Scratch (2 Ep),CALVIN 1-PoV Test,203,Our Full I-FailSense (GA),0.8867,0.8854,N/A,N/A,0.894,0.9064,0.9132
+Notebook 2,Stage-2 FS From Scratch (2 Ep),DROID 1-PoV (Zero-Shot),276,Our FS Blocks Only,0.5435,0.5435,N/A,N/A,0.3505,N/A,N/A
+Notebook 2,Stage-2 FS From Scratch (2 Ep),DROID 1-PoV (Zero-Shot),276,Our Full I-FailSense (GA),0.5543,0.5543,N/A,N/A,0.3204,0.558,0.396
+Notebook 2,Stage-2 FS From Scratch (2 Ep),AHA 1-PoV (Fail-Only),400,Our FS Blocks Only,0.9075,0.9075,N/A,N/A,N/A,N/A,N/A
+Notebook 2,Stage-2 FS From Scratch (2 Ep),AHA 1-PoV (Fail-Only),400,Our Full I-FailSense (GA),0.855,0.855,N/A,N/A,N/A,N/A,N/A
+Notebook 3,Stage-1 LoRA From Scratch (1 Ep),CALVIN 1-PoV Val,200,Raw PaliGemma-2 3B (Before LoRA),0.515,N/A,N/A,N/A,N/A,0.4729,0.5408
+Notebook 3,Stage-1 LoRA From Scratch (1 Ep),CALVIN 1-PoV Val,200,Our Stage-1 LoRA (1 Epoch),0.685,N/A,N/A,N/A,N/A,N/A,N/A
+Notebook 3,Stage-1 LoRA From Scratch (1 Ep),CALVIN 1-PoV Test,203,Our Stage-1 LoRA (1 Epoch),0.7833,N/A,N/A,N/A,N/A,0.8571,0.8626
