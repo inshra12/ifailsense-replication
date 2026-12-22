@@ -112,14 +112,7 @@ Full engineering audit documented in [`notes/upstream_code_audit.md`](notes/upst
 
 ---
 
-## Proposed Research Extensions (Towards Live VLA Reliability)
 
-1. **Disagreement-Aware Adaptive Layer Arbitration:** Replace hardcoded `ω_vlm = 2` voting with uncertainty/OOD-adaptive weighting across middle layers so a domain-shifted VLM head cannot override calmer internal layers.
-2. **Selective Abstention ("Stop & Ask Human"):** Trigger safe abstention / human clarification when internal layers disagree (`2–1` splits or high conformal uncertainty).
-3. **Subtle Partial-Execution / Near-Miss Failures:** Extend synthetic failure generation beyond full-trajectory instruction swaps to catch half-finished / dropped-midway tasks.
-4. **Online Monitoring Inside Live VLAs (`SmolVLA` / `OpenVLA`):** Embed multi-layer adaptive FS blocks directly inside a live VLA policy for real-time mid-trajectory failure detection and abstention.
-
----
 
 ## Repository Structure
 
